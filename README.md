@@ -8,6 +8,8 @@ A curated list of papers, tools, platforms for evaluating LLMs
 
 # Benchmarks
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Compare model-generated JSON drawing instructions using replayable whiteboard explanations and maintainer-reviewed outputs.
 # Tools
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework. Similar to Pytest but specialized for unit testing LLM outputs.
 
