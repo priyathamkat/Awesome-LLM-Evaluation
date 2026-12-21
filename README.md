@@ -8,6 +8,8 @@ A curated list of papers, tools, platforms for evaluating LLMs
 
 # Benchmarks
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A scripted tutoring-agent behavior benchmark with code-based checks for permissions, source quotes and answer withholding; real-model runs need API keys.
 # Tools
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework. Similar to Pytest but specialized for unit testing LLM outputs.
 
