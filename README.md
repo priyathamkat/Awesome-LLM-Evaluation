@@ -10,6 +10,7 @@ A curated list of papers, tools, platforms for evaluating LLMs
 
 # Tools
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework. Similar to Pytest but specialized for unit testing LLM outputs.
+- [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) - Open-source client for recording LLM responses and receiving measured signals for evaluation workflows through the NeoMundi API.
 
 # Platforms
 - [RELAI](https://relai.ai) - RELAI offers automated benchmark generating tools called *Data Agents* that can transform raw data into samples that can be used for LLM evaluation.
